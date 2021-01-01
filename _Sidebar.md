@@ -1,0 +1,1 @@
+![Tidal Bot](https://github.com/MiningMark48/Tidal-Bot/raw/master/.README_images/banner.png)
