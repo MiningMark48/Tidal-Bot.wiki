@@ -6,3 +6,4 @@ Currently, Tidal Bot is private and added to select servers. I hope to change th
  
 For Tidal Bot's predecessor written in Java, see [Tidal-Bot-Java](https://github.com/MiningMark48/Tidal-Bot-Java).
 
+Visit the [README](https://github.com/MiningMark48/Tidal-Bot/blob/master/README.md) for more info.
