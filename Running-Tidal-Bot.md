@@ -2,7 +2,7 @@ Although **not intended or supported yet**, do the following to run Tidal Bot yo
 
 1. Ensure you have [Python 3.7](https://www.python.org/downloads/) or higher installed
 2. Create a [virtual environment](https://docs.python-guide.org/dev/virtualenvs/)
-   - `python3.7 -m venv venv`
+   - `python -m venv venv`
 3. Activate the virtual environment
    - Windows: `.\venv\Scripts\activate` or `activate venv`
 4. Install dependencies found in [requirements.txt](https://github.com/MiningMark48/Tidal-Bot/blob/master/requirements.txt)
